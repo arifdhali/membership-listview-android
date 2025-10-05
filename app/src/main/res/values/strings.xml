@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">membership</string>
+    <string name="member_name">Member name</string>
+    <string name="member_id">Member ID</string>
+    <string name="member_contact">Member Contact</string>
+    <string name="register">Register</string>
+
+    <string-array name="plan_types">
+
+        <item>Basic</item>
+        <item>Standard</item>
+        <item>Premium</item>
+        <item>Annual</item>
+
+
+    </string-array>
+
+    <plurals name="delete_items">
+        <item quantity="one">Delete %d Item</item>
+        <item quantity="other">Delete %d Items</item>
+    </plurals>
+
+</resources>
+
