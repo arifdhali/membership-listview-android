@@ -40,18 +40,3 @@ Users can register new members, view their details in a ListView, and remove ent
 
 
 ---
-
-## 📝 Getting Started
-
-### Prerequisites
-
-- Android Studio installed
-- Basic knowledge of Java & XML
-- Android device or emulator
-
-### Installation
-
-1. Clone the repo:
-
-```bash
-git clone https://github.com/your-username/your-repo.git
